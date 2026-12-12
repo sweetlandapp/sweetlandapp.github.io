@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pişti, Batak, King, Spades, Hearts – 6 card games | SweetLand</title>
+<meta name="description" content="Six card games in one free app. Play offline or online. Google Play, Huawei AppGallery and App Store.">
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 26rem; margin: 3rem auto; padding: 0 1rem; text-align: center; color: #1c2733; background: #fff; }
+  h1 { font-size: 1.4rem; margin-bottom: .3rem; }
+  p { color: #5b6b7b; }
+  a.b { display: block; margin: .8rem 0; padding: .9rem 1rem; border-radius: .7rem; background: #0b63c5; color: #fff; text-decoration: none; font-weight: 600; }
+  @media (prefers-color-scheme: dark) { body { color: #e6edf3; background: #0e1620; } p { color: #9fb0c0; } }
+</style>
+</head>
+<body>
+<h1>Pişti · Batak · King · Spades · Hearts · Dirty Seven</h1>
+<p id="t">6 card games in one free app. / 6 kart oyunu tek uygulamada, ücretsiz.</p>
+<a class="b" id="play" href="https://play.google.com/store/apps/details?id=com.sweetland.poo">Google Play</a>
+<a class="b" id="ag" href="https://appgallery.huawei.com/app/C119905089">Huawei AppGallery</a>
+<a class="b" id="ios" href="https://apps.apple.com/app/id6845445380">App Store</a>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var keys = ['utm_source', 'utm_medium', 'utm_campaign'];
+  var ref = keys.filter(function (k) { return q.get(k); })
+    .map(function (k) { return k + '=' + encodeURIComponent(q.get(k)); }).join('&');
+  var play = document.getElementById('play');
+  if (ref) play.href += '&referrer=' + encodeURIComponent(ref);
+  var ua = navigator.userAgent || '';
+  var touch = navigator.maxTouchPoints > 1;
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && touch);
+  var huawei = /HUAWEI|HarmonyOS|HMSCore/i.test(ua);
+  var android = /Android/.test(ua);
+  var target = ios ? 'ios' : huawei ? 'ag' : android ? 'play' : null;
+  if (target) location.replace(document.getElementById(target).href);
+  if ((navigator.language || '').toLowerCase().indexOf('tr') === 0) {
+    document.documentElement.lang = 'tr';
+    document.getElementById('t').textContent = '6 kart oyunu tek uygulamada, ücretsiz.';
+  }
+})();
+</script>
+</body>
+</html>
