@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>SweetLand TikTok</title>
+<meta name="robots" content="noindex"></head>
+<body style="font-family:system-ui;text-align:center;margin:3rem">
+<p id="m">SweetLand TikTok connection...</p>
+<script>
+(function () {
+  var q = location.search;
+  history.replaceState(null, '', location.pathname);
+  var m = document.getElementById('m');
+  if (!q) { m.textContent = 'SweetLand'; return; }
+  fetch('http://127.0.0.1:8767/', { method: 'POST', body: q })
+    .then(function () { m.textContent = 'Done. You can close this tab.'; })
+    .catch(function () { m.textContent = 'Local listener is not running.'; });
+})();
+</script></body></html>
