@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pigeonhole – word category solitaire | SweetLand</title>
+<meta name="description" content="Sort word cards into their categories. 100 levels and a new puzzle every day. No ads, works offline.">
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 26rem; margin: 3rem auto; padding: 0 1rem; text-align: center; color: #1f3b4a; background: #fdf4e3; }
+  h1 { font-size: 1.6rem; margin-bottom: .3rem; }
+  p { color: #5b6b7b; }
+  a.b { display: block; margin: .8rem 0; padding: .9rem 1rem; border-radius: .7rem; background: #b9502b; color: #fff; text-decoration: none; font-weight: 600; }
+  @media (prefers-color-scheme: dark) { body { color: #f3e7d0; background: #17242b; } p { color: #b9c4cb; } }
+</style>
+</head>
+<body>
+<h1>Pigeonhole</h1>
+<p id="t">Sort word cards into their categories. 100 levels, a new puzzle every day, no ads.</p>
+<!-- Yalnız oyunun bulunduğu mağazalar (ortak kural): AppGallery ve App Store'a çıkınca aşağıya birer düğme eklenir (kalıp: pisti/index.html). -->
+<a class="b" id="play" href="https://play.google.com/store/apps/details?id=com.sweetland.pigeonhole">Google Play</a>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var keys = ['utm_source', 'utm_medium', 'utm_campaign'];
+  var ref = keys.filter(function (k) { return q.get(k); })
+    .map(function (k) { return k + '=' + encodeURIComponent(q.get(k)); }).join('&');
+  var play = document.getElementById('play');
+  if (ref) play.href += '&referrer=' + encodeURIComponent(ref);
+  var ua = navigator.userAgent || '';
+  if (/Android/.test(ua) && !/HUAWEI|HarmonyOS|HMSCore/i.test(ua)) location.replace(play.href);
+  if ((navigator.language || '').toLowerCase().indexOf('tr') === 0) {
+    document.documentElement.lang = 'tr';
+    document.getElementById('t').textContent = 'Kelime kartlarını kategorilerine ayır. 100 bölüm, her gün yeni bulmaca, reklam yok.';
+  }
+})();
+</script>
+</body>
+</html>
