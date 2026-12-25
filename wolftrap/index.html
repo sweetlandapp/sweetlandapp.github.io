@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wolftrap – killer escape game | SweetLand</title>
-<meta name="description" content="Wolftrap, a killer escape game. Google Play.">
+<meta name="description" content="Wolftrap, a killer escape game. Google Play and Huawei AppGallery.">
 <style>
   body { font-family: system-ui, sans-serif; max-width: 26rem; margin: 3rem auto; padding: 0 1rem; text-align: center; color: #1c2733; background: #fff; }
   h1 { font-size: 1.4rem; margin-bottom: .3rem; }
@@ -16,7 +16,8 @@
 <body>
 <h1>Wolftrap</h1>
 <p id="t">Killer escape game. / Katilden kaçış oyunu.</p>
-<a class="b" id="play" href="https://play.google.com/store/apps/details?id=com.AdaGames.Wolftrap">Google Play</a>
+<a class="b" id="play" href="https://play.google.com/store/apps/details?id=com.sweetland.wolftrap">Google Play</a>
+<a class="b" id="ag" href="https://appgallery.huawei.com/app/C120308763">Huawei AppGallery</a>
 <script>
 (function () {
   var q = new URLSearchParams(location.search);
@@ -30,7 +31,7 @@
   var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && touch);
   var huawei = /HUAWEI|HarmonyOS|HMSCore/i.test(ua);
   var android = /Android/.test(ua);
-  var target = android && !huawei ? 'play' : null;
+  var target = huawei ? 'ag' : android ? 'play' : null;
   if (target) location.replace(document.getElementById(target).href);
   if ((navigator.language || '').toLowerCase().indexOf('tr') === 0) {
     document.documentElement.lang = 'tr';
