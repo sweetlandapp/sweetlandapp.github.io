@@ -1,29 +1,59 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SweetLand</title>
+<title>SweetLand – mobil oyunlar / mobile games</title>
+<meta name="description" content="Card, tile, word, space and escape games by SweetLand. Google Play, Huawei AppGallery and App Store.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SweetLand – mobil oyunlar / mobile games">
+<meta property="og:description" content="Card, tile, word, space and escape games. Kart, okey, kelime, uzay ve kaçış oyunları.">
+<meta property="og:url" content="https://sweetlandapp.github.io/">
+<meta property="og:image" content="https://sweetlandapp.github.io/img/og_ana.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.jpg">
 <style>
-  body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #1c2733; background: #fff; }
-  h1 { margin-bottom: 0.2rem; }
-  a { color: #0b63c5; }
-  @media (prefers-color-scheme: dark) { body { color: #e6edf3; background: #0e1620; } a { color: #6cb4ff; } }
+  body { font-family: system-ui, sans-serif; max-width: 34rem; margin: 0 auto; padding: 1.5rem 1rem 2rem; line-height: 1.45; color: #1c2733; background: #f4f7fb; }
+  header { text-align: center; margin-bottom: 1.4rem; }
+  header img { border-radius: 50%; }
+  h1 { margin: .4rem 0 0; font-size: 1.8rem; }
+  header p { margin: .2rem 0 0; color: #5b6b7b; }
+  .o { display: flex; gap: .9rem; align-items: center; margin: .7rem 0; padding: .8rem; border-radius: 1rem; background: #fff; color: inherit; text-decoration: none; box-shadow: 0 1px 4px rgba(20, 40, 70, .12); }
+  .o:hover, .o:focus-visible { outline: 2px solid #0b63c5; }
+  .o img { flex: none; width: 5rem; height: 5rem; border-radius: 1.1rem; }
+  .o b { display: block; font-size: 1.1rem; }
+  .o i { display: block; font-style: normal; font-size: .95rem; }
+  .o small { display: block; margin-top: .25rem; color: #5b6b7b; }
+  html[lang=tr] .en, html[lang=en] .tr { display: none; }
+  footer { margin-top: 1.6rem; text-align: center; font-size: .9rem; color: #5b6b7b; }
+  footer a { color: #0b63c5; }
+  @media (prefers-color-scheme: dark) { body { color: #e6edf3; background: #0e1620; } .o { background: #182433; box-shadow: none; } header p, .o small, footer { color: #9fb0c0; } footer a { color: #6cb4ff; } }
 </style>
+<script>if ((navigator.language || '').toLowerCase().indexOf('tr') === 0) document.documentElement.lang = 'tr';</script>
 </head>
 <body>
-<h1>SweetLand</h1>
-<p>Mobil oyunlar / Mobile games</p>
-<ul>
-  <li><a href="pisti/">Pişti Oyun Online</a> (Pişti, Batak, King, Spades, Maça Kızı, Pis Yedili)</li>
-  <li><a href="okey/">101 Okey Meydan</a></li>
-  <li><a href="star-isles/">Star Isles</a></li>
-  <li><a href="wolftrap/">Wolftrap</a></li>
-  <li><a href="which-celebrity/">Which Celebrity</a></li>
-  <li><a href="which-horoscope/">Which Horoscope</a></li>
-</ul>
-<p>Google Play · Huawei AppGallery · App Store</p>
-<p><a href="https://sweetlandapp.github.io/sweetland-privacy/">Gizlilik / Privacy</a></p>
-<p>İletişim / Contact: <a href="mailto:supportsweetland@gmail.com">supportsweetland@gmail.com</a></p>
+<header>
+  <img src="img/logo.jpg" width="96" height="96" alt="SweetLand">
+  <h1>SweetLand</h1>
+  <p>Mobil oyunlar · Mobile games</p>
+</header>
+<main>
+  <a class="o" href="pisti/"><img src="img/poo.jpg" width="96" height="96" alt=""><span><b>Pişti &amp; Batak</b><i class="tr" lang="tr">Pişti, Batak, King, Spades, Maça Kızı ve Pis Yedili tek uygulamada.</i><i class="en" lang="en">Pishti, Batak, King, Spades, Hearts and Dirty Seven in one app.</i><small>Google Play · AppGallery · App Store</small></span></a>
+  <a class="o" href="okey/"><img src="img/okey101.jpg" width="96" height="96" alt=""><span><b>101 Okey Meydan</b><i class="tr" lang="tr">101 Okey ve Düz Okey, online ya da internetsiz. Çip yok, bahis yok.</i><i class="en" lang="en">101 Okey and classic Okey, online or offline. No chips, no betting.</i><small>Google Play · AppGallery</small></span></a>
+  <a class="o" href="pigeonhole/"><img src="img/pigeonhole.jpg" width="96" height="96" alt=""><span><b>Pigeonhole</b><i class="tr" lang="tr">Kelime kartlarını kategorilerine ayır. Her gün yeni bulmaca.</i><i class="en" lang="en">Sort word cards into their categories. A new puzzle every day.</i><small>Google Play</small></span></a>
+  <a class="o" href="star-isles/"><img src="img/star_isles.jpg" width="96" height="96" alt=""><span><b>Star Isles</b><i class="tr" lang="tr">Keşif, ticaret, filo savaşı. Her seferde yeni bir harita.</i><i class="en" lang="en">Explore, trade and fight with your fleet. Each run has its own map.</i><small>Google Play · AppGallery</small></span></a>
+  <a class="o" href="wolftrap/"><img src="img/wolftrap.jpg" width="96" height="96" alt=""><span><b>Wolftrap</b><i class="tr" lang="tr">Korku evinden kaçış: anahtarları bul, saklan, çık.</i><i class="en" lang="en">Horror house escape: find the keys, hide and get out.</i><small>Google Play · AppGallery</small></span></a>
+  <a class="o" href="which-celebrity/"><img src="img/whichcelebrity.jpg" width="96" height="96" alt=""><span><b>Hangi Ünlüsün? · Which Celebrity?</b><i class="tr" lang="tr">Resimli soruları cevapla, yıldız ikizini bul. Eğlence için.</i><i class="en" lang="en">Answer picture questions and find your star twin. Just for fun.</i><small>Google Play · AppGallery</small></span></a>
+  <a class="o" href="which-horoscope/"><img src="img/whichhoroscope.jpg" width="96" height="96" alt=""><span><b>Hangi Burç? · Which Horoscope?</b><i class="tr" lang="tr">12 burçtan hangisisin? Eğlence için bir test.</i><i class="en" lang="en">Which of the 12 star signs are you? A quiz just for fun.</i><small>Google Play · AppGallery</small></span></a>
+</main>
+<footer>
+  <p><a href="https://sweetlandapp.github.io/sweetland-privacy/">Gizlilik / Privacy</a> · <a href="mailto:supportsweetland@gmail.com">supportsweetland@gmail.com</a></p>
+</footer>
+<script>
+// Hangi hesaptan gelindiği (utm_*) oyun sayfasına taşınır, oradan mağazaya gider.
+if (/[?&]utm_/.test(location.search)) document.querySelectorAll('a.o').forEach(function (a) { a.href += location.search; });
+</script>
 </body>
 </html>
