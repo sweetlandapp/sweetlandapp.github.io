@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /tiktok-callback/
+
+Sitemap: https://sweetlandapp.github.io/sitemap.xml
